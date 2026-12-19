@@ -9,7 +9,7 @@
         >
             <!-- Image -->
             <div
-                class="relative grid aspect-[4/3] grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center rounded-xl bg-card p-[8%]"
+                class="relative grid aspect-4/3 grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center rounded-xl bg-card p-[8%]"
                 :class="{ 'lg:sticky lg:top-[73px]': layout === 'page' }"
             >
                 <div

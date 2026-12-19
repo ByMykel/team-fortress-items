@@ -23,7 +23,7 @@
                 "
             >
                 <span
-                    class="relative grid aspect-[4/3] grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center"
+                    class="relative grid aspect-4/3 grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center"
                 >
                     <ImageSpinner
                         v-if="!loaded.has(item.id)"
