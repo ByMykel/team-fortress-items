@@ -69,12 +69,7 @@
         </div>
 
         <template v-if="layout === 'sets'">
-            <div
-                v-if="loading"
-                class="grid grid-cols-2 gap-2 border-t border-line p-2 md:grid-cols-3 xl:grid-cols-4"
-            >
-                <ItemsSkeleton :number-items="8" />
-            </div>
+            <SetSkeleton v-if="loading" />
             <SetSection
                 v-for="item in visibleItems"
                 v-else
@@ -121,6 +116,7 @@ import { Item, Filter, FilterValues } from "../types"
 import ItemCard from "./ItemCard.vue"
 import ItemsSkeleton from "./ItemsSkeleton.vue"
 import SetSection from "./SetSection.vue"
+import SetSkeleton from "./SetSkeleton.vue"
 
 const PAGE = 48
 
