@@ -1,0 +1,42 @@
+import { Item, Filter } from "../types"
+
+interface BuiltCategory {
+    items: Item[]
+    filters: Filter[]
+}
+
+// Session-lived, in-memory cache of the expensive per-category build
+// (fetch + enhance + filter-option generation). Survives in-app navigation
+// so switching pages never reprocesses. Across reloads the browser's HTTP
+// cache serves the raw JSON.
+const cache = new Map<string, BuiltCategory>()
+const inflight = new Map<string, Promise<BuiltCategory>>()
+
+export async function getOrBuild(
+    key: string,
+    builder: () => Promise<BuiltCategory>
+): Promise<BuiltCategory> {
+    const cached = cache.get(key)
+    if (cached) return cached
+
+    const existing = inflight.get(key)
+    if (existing) return existing
+
+    const promise = builder()
+        .then((built) => {
+            cache.set(key, built)
+            inflight.delete(key)
+            return built
+        })
+        .catch((error) => {
+            inflight.delete(key)
+            throw error
+        })
+
+    inflight.set(key, promise)
+    return promise
+}
+
+export function clearProcessedCache() {
+    cache.clear()
+}

@@ -1,0 +1,40 @@
+{
+  "name": "team-fortress-items",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint --fix src",
+    "prettier": "prettier src --check --write",
+    "format": "npm run prettier && npm run lint",
+    "type-check": "vue-tsc --noEmit",
+    "add-update": "node scripts/add-update.mjs"
+  },
+  "dependencies": {
+    "@heroicons/vue": "^2.2.0",
+    "@vueuse/core": "^15.0.0",
+    "fuse.js": "^7.5.0",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.11",
+    "@typescript-eslint/parser": "^8.75.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "postcss": "^8.5.34",
+    "prettier": "3.10.2",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2",
+    "vue-eslint-parser": "^10.5.1",
+    "vue-tsc": "^3.4.1"
+  }
+}

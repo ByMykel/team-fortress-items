@@ -1,0 +1,44 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      vue-ecosystem:
+        patterns:
+          - "vue"
+          - "vue-router"
+          - "pinia"
+          - "@vueuse/*"
+      linting:
+        patterns:
+          - "eslint"
+          - "@eslint/*"
+          - "@typescript-eslint/*"
+          - "eslint-plugin-vue"
+          - "vue-eslint-parser"
+          - "globals"
+          - "prettier"
+      tailwind:
+        patterns:
+          - "tailwindcss"
+          - "@tailwindcss/*"
+          - "postcss"
+          - "autoprefixer"
+      vite:
+        patterns:
+          - "vite"
+          - "@vitejs/*"
+      type-definitions:
+        patterns:
+          - "@types/*"
+      headless-ui:
+        patterns:
+          - "@headlessui/*"
+          - "@heroicons/*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

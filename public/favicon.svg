@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="box"><path d="M32 6l24 12v28L32 58 8 46V18z"/></clipPath>
+    <clipPath id="right"><path d="M32 30l24-12v28L32 58z"/></clipPath>
+    <clipPath id="left"><path d="M8 18l24 12v28L8 46z"/></clipPath>
+  </defs>
+  <g transform="translate(32 32) scale(1.16) translate(-32 -32)">
+    <path d="M32 6l24 12v28L32 58 8 46V18z" fill="#6b5947"/>
+    <path d="M32 6l24 12-24 12L8 18z" fill="#a8927a"/>
+    <path d="M8 18l24 12v28L8 46z" fill="#8a745e"/>
+    <path d="M10 22l20 32" stroke="#9c8469" stroke-width="3.2" clip-path="url(#left)"/>
+    <path d="M8 18l24 12v3L8 21zM8 43l24 12v3L8 46zM8 18h3v28H8zM29 29.5h3V58h-3z" fill="#c0aa8f" clip-path="url(#left)"/>
+    <path d="M32 30l24-12v3L32 33zM32 55l24-12v3L32 58zM32 30h3v28h-3zM53 18h3v28h-3z" fill="#8f7862" clip-path="url(#right)"/>
+    <path d="M6 31l26 13 26-13M18 11l26 13v30" fill="none" stroke="#45494c" stroke-width="2.6" clip-path="url(#box)"/>
+    <g transform="matrix(1 -0.5 0 1 0 16)">
+      <path d="M41.8 45.5v-3a2.2 2.2 0 0 1 4.4 0v3" fill="none" stroke="#32373a" stroke-width="2"/>
+      <rect x="40" y="44.5" width="8" height="7.5" rx="1.2" fill="#5d7078"/>
+    </g>
+  </g>
+</svg>
