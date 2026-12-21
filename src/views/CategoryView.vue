@@ -4,7 +4,7 @@
         :key="page.path"
         :query="serviceOf(page).query"
         :title="`${page.title} · Team Fortress items`"
-        :label="page.title"
+        :label="page.classTabs || page.tabs ? page.title : undefined"
         :layout="page.layout"
     >
         <template
